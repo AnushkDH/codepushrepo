@@ -10,3 +10,8 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/AnushkDH/codepushrepo.git
 git push -u origin main
+
+this is usally the first step 
+this is done so the github records the changes made to repo. 
+    git config --global user.email "you@example.com"
+    git config --global user.name "Your Name
