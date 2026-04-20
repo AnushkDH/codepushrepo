@@ -1,0 +1,12 @@
+This is my first mannual code in java.
+I wish to send it to github.
+
+
+this is the git push command 
+echo "# codepushrepo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/AnushkDH/codepushrepo.git
+git push -u origin main
